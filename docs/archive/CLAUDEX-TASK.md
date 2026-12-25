@@ -23,7 +23,7 @@ documented non-game stop conditions. Record their final SHAs in `docs/evidence/s
 - Server seed: the final tested `RANGROO/Synthserver` main SHA after SYNTH completion.
 - Fallout client reference: the final tested `RANGROO/SYNTH` main SHA after SYNTH completion.
 - Reference client behavior: `Dwemer-Dynamics/Dialectic@eddbdc77a8347128b5cf5bcd68df0c2404fbf074`.
-- Skyrim design behavior: `Dwemer-Dynamics/CHIM@77c73ffb6bb32c226340bbda93b3aac5a7ad49f8`.
+- Skyrim design behavior: `Dwemer-Dynamics/CHIM-Legacy@77c73ffb6bb32c226340bbda93b3aac5a7ad49f8`.
 - Server lineage references: `Dwemer-Dynamics/DialecticServer@f447a9c6b59bfc689c788fb0139a0d13c6c6dc51`
   and `abeiro/HerikaServer@0dbfa3eb4d3197d8159b5ff2c77bfdb5bf98b4d0`.
 

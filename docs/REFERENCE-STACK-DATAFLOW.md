@@ -8,7 +8,7 @@ to copy incompatible code, assets, ABI assumptions or legacy transport.
 
 | Product | Pin at planning time | Role |
 | --- | --- | --- |
-| CHIM | `Dwemer-Dynamics/CHIM@77c73ffb6bb32c226340bbda93b3aac5a7ad49f8` | Skyrim client behavior/design vocabulary. |
+| CHIM | `Dwemer-Dynamics/CHIM-Legacy@77c73ffb6bb32c226340bbda93b3aac5a7ad49f8` | Skyrim client behavior/design vocabulary. |
 | HerikaServer | `abeiro/HerikaServer@0dbfa3eb4d3197d8159b5ff2c77bfdb5bf98b4d0` | Original PHP/Postgres AI server lineage. |
 | Dialectic | `Dwemer-Dynamics/Dialectic@eddbdc77a8347128b5cf5bcd68df0c2404fbf074` | Native Fallout NV client and server boundary. |
 | DialecticServer | `Dwemer-Dynamics/DialecticServer@f447a9c6b59bfc689c788fb0139a0d13c6c6dc51` | Modernized server feature baseline. |
