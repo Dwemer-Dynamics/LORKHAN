@@ -5,7 +5,7 @@ outcomes. It does not copy extender, Papyrus, GECK, UI asset, or game-specific i
 
 Reference behavior:
 
-- `Dwemer-Dynamics/CHIM@77c73ffb6bb32c226340bbda93b3aac5a7ad49f8`
+- `Dwemer-Dynamics/CHIM-Legacy@77c73ffb6bb32c226340bbda93b3aac5a7ad49f8`
 - `Dwemer-Dynamics/Dialectic@eddbdc77a8347128b5cf5bcd68df0c2404fbf074`
 - OpenMW `0.51.0@f4bec41444214a7903bebd178389ca22ca13f646`, Lua API 129
 
